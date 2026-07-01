@@ -22,6 +22,6 @@ public:
 			return 0;
 		}
 
-		return (int)(((double)1 - ((A - B) / B)) * 60);
+		return (int)(((double)1 - ((A - B) / B)) * 60.0);
 	}
 };
