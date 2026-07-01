@@ -6,9 +6,15 @@ using std::vector;
 class SimcheckFixture : public testing::Test
 {
 public:
-
+	SimCheck Sim;
 };
 
-TEST_F(SimcheckFixture, Test0)
+TEST_F(SimcheckFixture, LengthCheck1)
 {
+	EXPECT_EQ(Sim.length("ABC", "BC"), 30);
+}
+
+TEST_F(SimcheckFixture, LengthCheck2)
+{
+	EXPECT_EQ(Sim.length("ABCD", "BCD"), 40);
 }
