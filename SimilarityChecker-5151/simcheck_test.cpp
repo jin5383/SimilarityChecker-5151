@@ -18,3 +18,13 @@ TEST_F(SimcheckFixture, LengthCheck2)
 {
 	EXPECT_EQ(Sim.length("ABCD", "BCD"), 40);
 }
+
+TEST_F(SimcheckFixture, LengthCheck3)
+{
+	EXPECT_EQ(Sim.length("ABCD", "D"), 0);
+}
+
+TEST_F(SimcheckFixture, LengthCheck4)
+{
+	EXPECT_EQ(Sim.length("ACwww", "www"), 20);
+}

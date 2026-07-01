@@ -5,8 +5,23 @@ class SimCheck {
 public:
 	int length(string str1, string str2)
 	{
-		if (str1.length() == 3 && str2.length() == 2) return 30;
-		if (str1.length() == 4 && str2.length() == 3) return 40;
-		return 0;
+		double A, B;
+		if (str1.length() > str2.length())
+		{
+			A = str1.length();
+			B = str2.length();
+		}
+		else
+		{
+			A = str2.length();
+			B = str1.length();
+		}
+
+		if (A>=2*B)
+		{
+			return 0;
+		}
+
+		return (int)(((double)1 - ((A - B) / B)) * 60);
 	}
 };
